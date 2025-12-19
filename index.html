@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的电子名片</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* 漂亮的渐变背景 */
+            font-family: sans-serif;
+        }
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            width: 300px;
+        }
+        .avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%; /* 圆形头像 */
+            background-color: #ddd;
+            margin-bottom: 15px;
+            object-fit: cover;
+        }
+        h1 { margin: 10px 0; color: #333; font-size: 24px; }
+        p { color: #666; font-size: 14px; margin-bottom: 30px; }
+        .btn {
+            display: block;
+            background: #764ba2;
+            color: white;
+            text-decoration: none;
+            padding: 10px;
+            border-radius: 8px;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+        .btn:hover { background: #5a367f; }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" class="avatar" alt="头像">
+        
+        <h1>你的名字</h1>
+        <p>全栈开发练习生 | 亚马逊卖家</p>
+        
+        <a href="#" class="btn">加我微信</a>
+        <a href="#" class="btn" style="background:white; color:#333; border:1px solid #ccc">访问我的博客</a>
+    </div>
+
+</body>
+</html>
